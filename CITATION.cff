@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Local HTTPS"
+type: software
+authors:
+  - given-names: Luiz
+    family-names: Bizzio
+    orcid: "https://orcid.org/0009-0007-3653-0926"
+abstract: "An automated solution for local HTTPS infrastructure, certificate authority management, trusted TLS certificates, and certificate renewal."
+repository-code: "https://github.com/luizbizzio/local-https"
+license: MPL-2.0
+keywords:
+  - HTTPS
+  - TLS
+  - certificate management
+  - networking
+  - automation
